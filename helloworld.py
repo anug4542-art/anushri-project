@@ -1,1 +1,1 @@
-print('Hello world')
+printf("hello Ajiet")
